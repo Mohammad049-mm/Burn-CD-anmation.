@@ -29,11 +29,11 @@ pip install pygame-ce --user
 
 ## Verwendung
 
-1. Speichere den Python-Code als `nero.py`.
+1. Speichere den Python-Code als `neso.py`.
 2. Starte das Skript über VS Code oder direkt im Terminal:
 
 ```bash
-python nero.py
+python neso.py
 ```
 
 ## Anpassung
