@@ -1,3 +1,8 @@
+![Vorschau](screenshot.png)
+
+
+
+
 # Modern Optical Burn Transfer (Old-Style Animation)
 
 Eine moderne, flüssige Python-Animation im Old-Design, inspiriert von der klassischen Software-Burning-Transfer-Animation. Weiße Dokumente schweben im ruhigen Laufwerkstempo von einem modernen Display zu einer schillernden CD/DVD und lösen beim Eintauchen einen leuchtenden Energie-Impuls aus.
